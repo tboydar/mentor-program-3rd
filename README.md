@@ -777,7 +777,7 @@ HTML 的部分就簡單帶過幾個常見的 tag，帶到 head 的一些屬性�
 
 這一週會使用 Sequelize 這個套件來做 ORM 以及串接資料庫。
 
-[HW22 作業連結](/homeworks/week22/be)
+HW22 後端作業（此版本未收錄）
 
 #### 自我檢測
 
@@ -815,7 +815,7 @@ HTML 的部分就簡單帶過幾個常見的 tag，帶到 head 的一些屬性�
 
 這週會使用 nginx + pm2 來部署我們之前寫好的 web application。
 
-[HW23 作業連結](/homeworks/week23/be)
+HW23 後端作業（此版本未收錄）
 
 #### 自我檢測
 
@@ -869,7 +869,7 @@ HTML 的部分就簡單帶過幾個常見的 tag，帶到 head 的一些屬性�
 4. 第二期 React + Redux 補充：this
 5. 程式導師實驗計畫：Lesson 13-2 之 React + Redux 下
 
-[HW24 作業連結](/homeworks/week24/fe)
+HW24 前端作業（此版本未收錄）
 
 #### 自我檢測
 
